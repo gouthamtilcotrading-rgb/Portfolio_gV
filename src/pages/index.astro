@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Pillars from '../components/Pillars.astro';
+import ProjectCycler from '../components/ProjectCycler.tsx';
+import Approach from '../components/Approach.astro';
+import Capabilities from '../components/Capabilities.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+---
+
+<Base>
+  <Hero />
+  <Pillars />
+  <section id="projects" class="section">
+    <div class="container">
+      <p class="eyebrow" style="margin-bottom: 16px;">THE TRAJECTORY</p>
+      <h2 style="font-family: 'Space Grotesk Variable', sans-serif; font-size: var(--fs-h2); font-weight: 700; margin-bottom: 48px;">Career arc.</h2>
+      <ProjectCycler client:visible />
+    </div>
+  </section>
+  <Approach />
+  <Capabilities />
+  <SiteFooter />
+</Base>

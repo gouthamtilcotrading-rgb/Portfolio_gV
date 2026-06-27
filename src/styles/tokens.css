@@ -1,0 +1,56 @@
+/* Design tokens — single source of truth (§3) */
+@import 'tailwindcss';
+
+@theme {
+  --color-canvas: #EBEEF1;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F4F6F8;
+  --color-ink: #14181E;
+  --color-ink-muted: #5C6672;
+  --color-hairline: #D5DCE3;
+  --color-accent: #F2992E;
+  --color-accent-press: #D97E16;
+  --color-data: #1C7A8C;
+  --color-data-soft: #DCEBEE;
+  --color-focus-ring: #1C7A8C;
+}
+
+:root {
+  /* Raw token values (used via var() in components) */
+  --canvas: #EBEEF1;
+  --surface: #FFFFFF;
+  --surface-2: #F4F6F8;
+  --ink: #14181E;
+  --ink-muted: #5C6672;
+  --hairline: #D5DCE3;
+  --accent: #F2992E;
+  --accent-press: #D97E16;
+  --data: #1C7A8C;
+  --data-soft: #DCEBEE;
+  --focus-ring: #1C7A8C;
+
+  /* Typography scale */
+  --fs-eyebrow: 0.78rem;
+  --fs-body: 1.0625rem;
+  --fs-lead: clamp(1.15rem, 0.9rem + 1vw, 1.4rem);
+  --fs-h3: clamp(1.35rem, 1.1rem + 1.2vw, 1.9rem);
+  --fs-h2: clamp(2rem, 1.4rem + 2.6vw, 3.1rem);
+  --fs-display: clamp(2.6rem, 1.6rem + 4.6vw, 5rem);
+  --lh-tight: 1.05;
+  --lh-snug: 1.25;
+  --lh-body: 1.6;
+
+  /* Spacing & layout */
+  --space-unit: 4px;
+  --container: 1120px;
+  --gutter: clamp(20px, 5vw, 64px);
+  --radius-card: 12px;
+  --radius-pill: 999px;
+  --radius-node: 999px;
+
+  /* Motion */
+  --ease-glide: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-glide: 450ms;
+  --dur-panel: 340ms;
+  --dur-micro: 160ms;
+}

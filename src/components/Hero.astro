@@ -1,0 +1,139 @@
+---
+---
+
+<section id="hero" class="section" style="padding-top: clamp(80px, 15vh, 160px);">
+  <div class="container" style="max-width: 860px;">
+
+    <!-- Eyebrow -->
+    <p class="eyebrow" style="margin-bottom: 8px;">PORTFOLIO — GOUTHAM VISHNU</p>
+    <p class="eyebrow" style="margin-bottom: 40px; color: var(--data);">
+      E-COMMERCE · BRAND &amp; CONTENT · CONSUMER RESEARCH
+    </p>
+
+    <!-- Name -->
+    <h1
+      style="font-family: 'Space Grotesk Variable', sans-serif; font-size: var(--fs-display); font-weight: 700; line-height: var(--lh-tight); margin-bottom: 28px;"
+    >
+      Goutham Vishnu
+    </h1>
+
+    <!-- Positioning line -->
+    <p class="lead" style="max-width: 640px; margin-bottom: 40px; color: var(--ink-muted);">
+      I turn consumer insight into content that performs — pairing creative craft
+      with hard analytics and the long-view planning that scales it across markets.
+    </p>
+
+    <!-- Pillar labels -->
+    <p
+      class="mono"
+      style="font-size: var(--fs-eyebrow); letter-spacing: 0.06em; color: var(--ink-muted); margin-bottom: 48px;"
+    >
+      Creativity
+      <span style="display: inline-block; width: 1px; height: 14px; background: var(--hairline); vertical-align: middle; margin-inline: 16px;"></span>
+      Analytics
+      <span style="display: inline-block; width: 1px; height: 14px; background: var(--hairline); vertical-align: middle; margin-inline: 16px;"></span>
+      Long-term planning
+    </p>
+
+    <!-- Trajectory preview SVG -->
+    <div style="margin-bottom: 56px; overflow: hidden;" aria-hidden="true">
+      <svg
+        class="trajectory-line"
+        viewBox="0 0 800 32"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        style="width: 100%; max-width: 720px; height: auto;"
+        role="img"
+        aria-label="Trajectory preview"
+      >
+        <!-- Horizontal line -->
+        <line
+          class="traj-path"
+          x1="24" y1="16" x2="776" y2="16"
+          stroke="var(--hairline)"
+          stroke-width="2"
+          stroke-linecap="round"
+        />
+        <!-- Node 1 — accent filled -->
+        <circle cx="24"  cy="16" r="7" fill="var(--accent)" />
+        <circle cx="24"  cy="16" r="3" fill="var(--surface)" />
+        <!-- Node 2 -->
+        <circle cx="275" cy="16" r="6" fill="var(--canvas)" stroke="var(--hairline)" stroke-width="2" />
+        <!-- Node 3 -->
+        <circle cx="525" cy="16" r="6" fill="var(--canvas)" stroke="var(--hairline)" stroke-width="2" />
+        <!-- Node 4 -->
+        <circle cx="776" cy="16" r="6" fill="var(--canvas)" stroke="var(--hairline)" stroke-width="2" />
+      </svg>
+    </div>
+
+    <!-- CTAs -->
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px;">
+      <a
+        href="#projects"
+        style="display: inline-flex; align-items: center; padding: 14px 32px; background: var(--accent); color: var(--surface); font-weight: 500; font-size: var(--fs-body); border-radius: var(--radius-pill); text-decoration: none; transition: background var(--dur-micro) ease;"
+        class="hero-cta-primary"
+      >
+        View Projects
+      </a>
+      <a
+        href="mailto:gouthamvishnuug7@gmail.com"
+        class="mono"
+        style="font-size: var(--fs-eyebrow); color: var(--data); text-decoration: none; letter-spacing: 0.04em; transition: color var(--dur-micro) ease;"
+      >
+        gouthamvishnuug7@gmail.com
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<style>
+  /* Trajectory draw animation */
+  .traj-path {
+    stroke-dasharray: 752;
+    stroke-dashoffset: 752;
+    animation: draw-line 1.6s var(--ease-glide) 0.4s forwards;
+  }
+
+  @keyframes draw-line {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+
+  /* Node fade-in */
+  .trajectory-line circle {
+    opacity: 0;
+    animation: fade-node 0.5s ease forwards;
+  }
+
+  .trajectory-line circle:nth-child(2) { animation-delay: 0.4s; }
+  .trajectory-line circle:nth-child(3) { animation-delay: 0.5s; }
+  .trajectory-line circle:nth-child(4) { animation-delay: 0.9s; }
+  .trajectory-line circle:nth-child(5) { animation-delay: 1.0s; }
+  .trajectory-line circle:nth-child(6) { animation-delay: 1.3s; }
+  .trajectory-line circle:nth-child(7) { animation-delay: 1.6s; }
+
+  @keyframes fade-node {
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Primary CTA hover */
+  .hero-cta-primary:hover {
+    background: var(--accent-press) !important;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    .traj-path {
+      stroke-dashoffset: 0;
+      animation: none;
+    }
+    .trajectory-line circle {
+      opacity: 1;
+      animation: none;
+    }
+  }
+</style>

@@ -1,0 +1,64 @@
+---
+const pillars = [
+  {
+    name: 'Creativity',
+    description: 'Concept to content. Story-driven, visually sharp.',
+  },
+  {
+    name: 'Analytics',
+    description: 'Data-informed decisions. Measured, optimized, proven.',
+  },
+  {
+    name: 'Long-term Planning',
+    description: 'Systems that scale. Built to last across markets.',
+  },
+];
+---
+
+<section id="pillars" class="section" style="padding-top: 0; padding-bottom: clamp(48px, 8vh, 96px);">
+  <div class="container">
+    <div class="pillars-grid">
+      {pillars.map((pillar) => (
+        <div class="pillar-item">
+          <p class="mono pillar-label">{pillar.name}</p>
+          <p class="pillar-desc">{pillar.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  @media (min-width: 1024px) {
+    .pillars-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+    }
+  }
+
+  .pillar-item {
+    border-top: 1px solid var(--hairline);
+    padding-top: 20px;
+  }
+
+  .pillar-label {
+    font-size: var(--fs-eyebrow);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .pillar-desc {
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    color: var(--ink-muted);
+  }
+</style>

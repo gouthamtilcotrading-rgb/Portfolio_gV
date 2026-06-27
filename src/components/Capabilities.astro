@@ -1,0 +1,105 @@
+---
+const groups = [
+  {
+    pillar: 'Creativity',
+    borderColor: 'var(--accent)',
+    items: [
+      'A+ content & creative strategy',
+      'Video production (Premiere, After Effects)',
+      'Visual design (Adobe Creative Suite)',
+      'GenAI creative (Midjourney, DALL·E, ChatGPT, Gemini)',
+      'Product storytelling & copy',
+      'Brand & identity design',
+    ],
+  },
+  {
+    pillar: 'Analytics',
+    borderColor: 'var(--data)',
+    items: [
+      'A/B & image experimentation',
+      'Performance dashboards (CTR, CPC, ACoS)',
+      'Consumer & stakeholder surveys',
+      'Market & competitive research',
+      'KPI tracking & reporting',
+      'Data-driven decision-making',
+    ],
+  },
+  {
+    pillar: 'Long-term Planning',
+    borderColor: 'var(--hairline)',
+    items: [
+      'Catalog architecture across 10 markets',
+      'SOP & workflow design',
+      'Operating-plan creation',
+      'Budget ownership',
+      'Cross-functional program management',
+      'Localization at scale (6 languages)',
+    ],
+  },
+];
+---
+
+<section id="capabilities" class="section">
+  <div class="container">
+    <p class="eyebrow" style="margin-bottom: 16px;">CAPABILITIES</p>
+    <h2
+      style="font-family: 'Space Grotesk Variable', sans-serif; font-size: var(--fs-h2); font-weight: 700; line-height: var(--lh-tight); margin-bottom: 48px;"
+    >
+      What I bring.
+    </h2>
+
+    <div class="cap-grid">
+      {groups.map((group) => (
+        <div class="cap-group" style={`border-left: 3px solid ${group.borderColor};`}>
+          <p class="mono cap-pillar">{group.pillar}</p>
+          <ul class="cap-list">
+            {group.items.map((item) => (
+              <li class="cap-item">{item}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .cap-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  @media (min-width: 1024px) {
+    .cap-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px;
+    }
+  }
+
+  .cap-group {
+    padding-left: 20px;
+  }
+
+  .cap-pillar {
+    font-size: var(--fs-eyebrow);
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+
+  .cap-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .cap-item {
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    color: var(--ink-muted);
+    padding-block: 4px;
+  }
+</style>
